@@ -10,6 +10,9 @@ Rust 基本
 ### プロジェクトのビルド
 `cargo build`
 
+### プロジェクトのチェック
+`cargo check`
+
 ### プロジェクトの実行
 `cargo run`
 
