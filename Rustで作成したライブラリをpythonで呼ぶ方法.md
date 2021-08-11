@@ -28,7 +28,7 @@ cargo build --release
 `cargo build --release`を実行すると、`target/release`内にWindowsであれば`.dll`, <br>
 Linuxであれば`.so`、Macであれば`.dylib`が作成されます。<br>
 作成されたファイルを以下対応拡張子に変更し、利用するpythonスクリプトと同じディレクトリに格納することでpythonで利用することができます。<br>
-|  OS  |  --releaseで作成されるファイル |   pythonで利用するために  |
+|  OS  |  --releaseで作成されるファイル |   pythonで利用するための変更先拡張子  |
 | ---- | ---- | ---- |
 |  Windows  |  .dll | .pyd |
 |  Mac  |  .dylib  | .so |
